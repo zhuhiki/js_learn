@@ -23,7 +23,7 @@ def get_m(x):
 '''特别注意丨不是符号|而是汉字丨'''
 #
 #
-url = "https://match.yuanrenxue.com/api/question/2"
+url = "https://match.yuanrenxue.cn/api/question/2"
 headers = {"User-Agent": "yuanrenxue"}
 prices = []
 for i in range(5):

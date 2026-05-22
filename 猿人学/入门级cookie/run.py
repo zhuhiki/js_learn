@@ -59,7 +59,7 @@ def get_cookie():
     return cookies_tmp
 
 
-url = "https://match.yuanrenxue.com/api/question/13"
+url = "https://match.yuanrenxue.cn/api/question/13"
 headers = {"User-Agent": 'yuanrenxue'}
 prices = []
 params = {"page": 5,"pageSize":10,"kw":''}
