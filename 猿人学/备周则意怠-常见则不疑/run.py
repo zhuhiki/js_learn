@@ -97,4 +97,6 @@ ins.exports 是一个对象，包含了 Wasm 模块中所有 export 的内容。
 将该函数赋值给 window.q，使其成为全局函数，其他脚本或控制台就可以直接调用 window.q()。
 
 结果：你在控制台测试的 window.q(a, b) 就是这个 Wasm 函数。
+
+
 '''
