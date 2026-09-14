@@ -1,0 +1,13 @@
+CookieJar和HTTPCookieProcessor
+我们在使用爬虫的时候，经常会用到cookie进行模拟登陆和访问。在使用urllib库做爬虫，我们需要借助http.cookiejar库中的CookieJar来实现。
+
+类似于session
+
+使用request加session的版本是get_page_function,直接封装成了函数，外部调用即可
+
+
+进入网站滑动滑块后在anzheng_huadong.php下一个XHR断点，清除数据后再滑动断住。
+
+然后扣出还原形如_0x58978a[_0x3808d7(0x3a5, 'O!Sc')](_0x49346f, _0x3967f4(_0x4bd06e))的代码
+
+最关键是_0x3967f4方法的加密，加密完后用MD5再加一次密得到token
